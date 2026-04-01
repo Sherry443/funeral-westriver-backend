@@ -750,7 +750,7 @@ process.on('uncaughtException', (err) => {
 // ─── START ───────────────────────────────────────────────────────────────
 const PORT = process.env.PORT || 4000;
 const server = app.listen(PORT, () =>
-  console.log(`✅ Backend running on http://localhost:${PORT} [${process.env.NODE_ENV || 'development'}]`)
+  console.log(`✅ Backend running [${process.env.NODE_ENV || 'development'}]`)
 );
 
 server.on('error', (err) => {
